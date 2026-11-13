@@ -160,7 +160,7 @@ function home() {
   <div class="apex-hero-bottom"><span>RESIDENTIAL</span><i></i><span>COMMERCIAL</span><i></i><span>INFRASTRUCTURE</span><span class="apex-scroll">SCROLL TO EXPLORE ↓</span></div>
 </section>
 
-<section class="apex-ribbon"><div class="apex-ribbon-track"><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b></div></section>
+<section class="apex-ribbon"><div class="apex-ribbon-track"><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b><span>BUILT AROUND YOUR SITE</span><b>✳</b><span>CONCRETE WITH PURPOSE</span><b>✳</b><span>PLANNED WITH PRECISION</span><b>✳</b></div></section>
 
 <section class="section apex-intro-section">
   <div class="container">
@@ -494,7 +494,7 @@ function home2() {
   <div class="atelier-hero-footer"><span>RESIDENTIAL + COMMERCIAL + INFRASTRUCTURE</span><span>SCROLL TO EXPLORE ↓</span></div>
 </section>
 
-<section class="atelier-marquee"><div class="atelier-marquee-inner"><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b><span>SUPPLY WITH PURPOSE</span><b>✳</b><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b></div></section>
+<section class="atelier-marquee"><div class="atelier-marquee-inner"><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b><span>SUPPLY WITH PURPOSE</span><b>✳</b><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b><span>SUPPLY WITH PURPOSE</span><b>✳</b><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b><span>SUPPLY WITH PURPOSE</span><b>✳</b><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b><span>SUPPLY WITH PURPOSE</span><b>✳</b><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b><span>SUPPLY WITH PURPOSE</span><b>✳</b><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b><span>SUPPLY WITH PURPOSE</span><b>✳</b><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b><span>SUPPLY WITH PURPOSE</span><b>✳</b><span>FORM FOLLOWS FUNCTION</span><b>✳</b><span>THE DETAILS BUILD TRUST</span><b>✳</b><span>SUPPLY WITH PURPOSE</span><b>✳</b></div></section>
 
 <section class="section atelier-manifesto" id="atelier-story">
   <div class="container atelier-manifesto-grid">
@@ -722,6 +722,8 @@ function about() {
       </div>
       <div class="kicker-content">
         <small>Built on automated batching plants, disciplined material grading and coordinated delivery teams.</small>
+        <small style="margin-top:14px">Founded to bring complete predictability to ready mix supply, our facility pairs high-capacity twin silos with computerized PLC batching to eliminate pour delays and slump variations.</small>
+        <small style="margin-top:14px">From high-strength foundation rafts to commercial slabs, every load is calibrated with precision moisture sensors, certified admixtures and synchronized transit fleet tracking.</small>
       </div>
       <div class="kicker-footer">
         <div class="kicker-cert-badge">

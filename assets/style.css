@@ -135,7 +135,7 @@ html[dir="rtl"] .home2-step{padding:22px 0 10px 18px}
 .about-kicker .kicker-num{font:900 62px/0.95 Manrope;letter-spacing:-.04em;background:linear-gradient(180deg,#fff 30%,#ff9567 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;display:block;margin:0 0 10px}
 .about-kicker b{font:800 12px/1.3 Manrope;letter-spacing:.16em;color:#fff;text-transform:uppercase;display:block}
 .kicker-line{height:2px;width:44px;background:linear-gradient(90deg,#ff9567,transparent);margin:16px 0;border-radius:2px}
-.about-kicker .kicker-content small{font-size:13.5px;line-height:1.65;color:#c9d8d4;display:block}
+.about-kicker .kicker-content small{font-size:13.5px;line-height:1.65;color:#c9d8d4;display:block}.about-kicker .kicker-content small + small{margin-top:14px}
 .kicker-footer{margin-top:auto;padding-top:22px;border-top:1px solid rgba(255,255,255,.08)}
 .kicker-cert-badge{display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:700;color:#a7bbb6}
 .cert-check{width:22px;height:22px;border-radius:50%;background:rgba(255,149,103,.16);border:1px solid rgba(255,149,103,.35);color:#ff9567;display:grid;place-items:center;font-size:11px;font-weight:900;flex-shrink:0}
@@ -605,9 +605,11 @@ html[dir="rtl"] .page-closing-inner{direction:rtl}
 .apex-vertical-type{position:absolute;right:-7px;top:20%;writing-mode:vertical-rl;font:800 8px Manrope;letter-spacing:.22em;color:#ffffff9c}
 .apex-hero-bottom{position:absolute;bottom:0;left:0;right:0;display:flex;align-items:center;gap:17px;padding:20px max(24px,calc((100vw - 1180px)/2));border-top:1px solid #ffffff2b;font:800 8px Manrope;letter-spacing:.16em;color:#c7d1cc}
 .apex-hero-bottom i{width:4px;height:4px;background:var(--apex-orange);border-radius:50%}.apex-scroll{margin-left:auto;color:#ff9a70}
-.apex-ribbon,.atelier-marquee{overflow:hidden;background:var(--apex-orange);color:#fff;white-space:nowrap}
-.apex-ribbon-track,.atelier-marquee-inner{display:flex;align-items:center;justify-content:space-around;gap:48px;width:max-content;padding:18px 0;animation:apexMarquee 28s linear infinite}
-.apex-ribbon-track span,.atelier-marquee-inner span{font:800 10px Manrope;letter-spacing:.19em}.apex-ribbon-track b,.atelier-marquee-inner b{font-size:18px}
+.apex-ribbon,.atelier-marquee{overflow:hidden;background:var(--apex-orange);color:#fff;white-space:nowrap;user-select:none}
+.apex-ribbon-track,.atelier-marquee-inner{display:flex;align-items:center;gap:44px;width:max-content;padding:17px 0;will-change:transform;animation:apexMarquee 45s linear infinite}
+.apex-ribbon:hover .apex-ribbon-track,.atelier-marquee:hover .atelier-marquee-inner{animation-play-state:paused}
+.apex-ribbon-track span,.atelier-marquee-inner span{font:800 11.5px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#fff;white-space:nowrap}
+.apex-ribbon-track b,.atelier-marquee-inner b{font-size:16px;color:#fff;opacity:.9;display:inline-flex;align-items:center}
 .apex-section-heading{text-align:center;max-width:760px;margin:0 auto 58px}
 .apex-section-heading .apex-eyebrow{justify-content:center}
 .apex-section-heading h2,.apex-capability-copy h2,.apex-delivery-copy h2,.atelier-gallery-head h2,.atelier-approach-copy h2,.service-detail-copy h2,.service-final-copy h2{font:800 clamp(38px,5vw,64px)/1.04 Manrope,sans-serif;letter-spacing:-.06em;color:var(--apex-ink);margin:16px 0 19px}
@@ -5527,3 +5529,118 @@ body[data-page="home"] .menu-toggle:hover {
     grid-column: auto !important;
   }
 }
+
+/* ==========================================================================
+   Contact Page: Tablet View (768px alone) Section Alignment Rule
+   - In contact page in tab view at 768px alone, keep contact section in 1 by 1 alignment
+   - Stacks .contact-card and .form-card vertically (single column)
+   - 1024px and desktop views remain 2-column side-by-side untouched
+   ========================================================================== */
+@media (max-width: 768px) {
+  body[data-page="contact"] .contact-grid,
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+    gap: 35px !important;
+  }
+}
+
+/* ==========================================================================
+   About Page: Purpose Section (Our Mission & Our Vision) Alignment & Color
+   - Keeps text (eyebrow, h2, paragraph) across both cards on the exact same horizontal line
+   - Uses subgrid (with flex fallback) so headings and paragraphs align horizontally
+   - Keeps text in bright, vibrant, high-contrast colors in both bright (light) and dark modes
+   ========================================================================== */
+@media (min-width: 768px) {
+  .about-purpose-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 22px !important;
+    align-items: stretch !important;
+  }
+  .purpose-card {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+  }
+  .purpose-card .eyebrow {
+    margin-bottom: 14px !important;
+  }
+  .purpose-card h2 {
+    margin: 0 0 16px !important;
+    min-height: 140px;
+    max-width: 100% !important;
+  }
+  .purpose-card p {
+    margin: 0 !important;
+    max-width: 100% !important;
+    font-size: 14.5px !important;
+    line-height: 1.7 !important;
+  }
+}
+
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 768px) {
+    .about-purpose-grid {
+      grid-template-rows: auto auto 1fr !important;
+    }
+    .purpose-card {
+      display: grid !important;
+      grid-template-rows: subgrid !important;
+      grid-row: span 3 !important;
+      align-content: start !important;
+    }
+    .purpose-card h2 {
+      min-height: unset !important;
+    }
+  }
+}
+
+/* Bright text colors in both bright (light) and dark mode */
+.purpose-card h2,
+html[data-theme="dark"] main .purpose-card h2 {
+  color: #ffffff !important;
+}
+
+.purpose-dark p,
+.purpose-orange p,
+.purpose-card p,
+html[data-theme="dark"] main .purpose-card.purpose-dark p,
+html[data-theme="dark"] main .purpose-card.purpose-orange p,
+html[data-theme="dark"] main .purpose-card p {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+.purpose-dark .eyebrow,
+html[data-theme="dark"] main .purpose-card.purpose-dark .eyebrow,
+html[data-theme="dark"] main .purpose-dark .eyebrow {
+  color: #ff9f73 !important;
+}
+.purpose-dark .eyebrow:before,
+html[data-theme="dark"] main .purpose-card.purpose-dark .eyebrow:before,
+html[data-theme="dark"] main .purpose-dark .eyebrow:before {
+  background: #ff9f73 !important;
+}
+
+.purpose-orange .eyebrow,
+html[data-theme="dark"] main .purpose-card.purpose-orange .eyebrow,
+html[data-theme="dark"] main .purpose-orange .eyebrow {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+.purpose-orange .eyebrow:before,
+html[data-theme="dark"] main .purpose-card.purpose-orange .eyebrow:before,
+html[data-theme="dark"] main .purpose-orange .eyebrow:before {
+  background: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* Home 1 & Home 2: Ribbon & Marquee continuous styling in light and dark mode */
+html[data-theme="dark"] .apex-ribbon,
+html[data-theme="dark"] .atelier-marquee {
+  background: var(--apex-orange, #ef6b35) !important;
+  color: #ffffff !important;
+}
+
+
+
